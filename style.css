@@ -517,3 +517,13 @@ footer {
   object-fit: cover;
   border-radius: 50%;
 }
+.hero-photo {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+  margin-bottom: 1.5rem;
+  display: block;
+}
