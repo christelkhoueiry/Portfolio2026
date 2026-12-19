@@ -527,3 +527,32 @@ footer {
   margin-bottom: 1.5rem;
   display: block;
 }
+/* Nom en dégradé */
+.hero-name span {
+  background: linear-gradient(90deg, var(--accent), var(--violet));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Photo avec un contour en dégradé */
+.hero-photo {
+  border: 4px solid transparent;
+  background: linear-gradient(var(--bg), var(--bg)) padding-box,
+              linear-gradient(135deg, var(--accent), var(--violet)) border-box;
+}
+
+/* Cartes qui se soulèvent avec une touche de couleur */
+.project-card, .skill-group, .stat-box {
+  border-top: 3px solid var(--accent);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.project-card:hover, .skill-group:hover, .stat-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* Barres de compétences colorées */
+.skill-bar {
+  background: linear-gradient(90deg, var(--accent), var(--violet));
+}
